@@ -1,0 +1,41 @@
+/* font setup */
+
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: #EAECED --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #CAEB66;
+  --color-secondary: #0B0B0B;
+  --color-base:#FFFFFF;
+}
+
+
+
+/* font use */
+body{
+  font-family: "Urbanist", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+/* navlink style */
+li a{
+  @apply ml-4
+}
+li a.active{
+  @apply bg-primary rounded-4xl
+}
+/* sign button style */
+.signin{
+  @apply px-8 py-2 border-2 border-gray-500 rounded-xl
+}
+.signup{
+  @apply px-8 py-[10px] bg-primary rounded-xl ml-2
+}
